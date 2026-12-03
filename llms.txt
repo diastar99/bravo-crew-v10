@@ -1,6 +1,6 @@
 # 브라보 커피차 (BRAVO COFFEE)
 
-> 경기도 김포 기반의 이동 커피차 케이터링 서비스. 연예인 서포트, 기업행사, 촬영장 현장에 커피차를 보내고 현수막·컵홀더 스티커 등 출력물까지 함께 준비한다. 운영: 브라보푸드(대표 박성민). 갤러리아 백화점 카페 페스틴(CAFETERIA FESTIN) 직영 이동 커피차.
+> 경기도 김포 기반의 이동 커피차 케이터링 서비스. 연예인 서포트, 기업행사, 촬영장 현장에 커피차를 보내고 현수막·컵홀더 스티커 등 출력물까지 함께 준비한다. 운영: 브라보푸드(대표 박성민). 수원 광교 갤러리아 백화점 4층 카페 페스틴(CAFETERIA FESTIN) 직영 1호 이동 커피차.
 
 ## 핵심 정보
 - 서비스: 연예인 서포트 · 기업행사 · 촬영장 · 체육행사·단체행사 커피차 케이터링
@@ -16,8 +16,6 @@
 
 ## 링크
 - 홈페이지: https://diastar99.github.io/bravo-crew-v10/
-- 디지털 메뉴판: https://diastar99.github.io/coffee-menu/
-- 출장비 손익 계산기: https://diastar99.github.io/bravo-fee-calc/
 - 인스타그램: https://www.instagram.com/bravo_1782
 - 카카오톡 오픈채팅: https://open.kakao.com/o/sGcw615e
 - 구글 지도: https://maps.google.com/?cid=6679783431343088772
