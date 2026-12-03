@@ -42,4 +42,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://diastar99.github.io/bravo-crew-v10/sitemap.xml
+Sitemap: https://diastar99.github.io/coffee-menu/sitemap.xml
